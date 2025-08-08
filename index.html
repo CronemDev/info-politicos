@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Info Políticos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+ 
+    <div class="nav-bar"><img src="logo.png" alt=""></div>
+    <h1>Busque por informações <br>sobre deputados ativos ou inativos</h1>
+
+
+
+    <!--CONTENTiNPUT  START HERE :D-->
+
+    <section class="card">
+    <header class="card__header">Legislatura atual</header>
+
+    <div class="card__body">
+      <label for="nome" class="label">Nome</label>
+
+      <!-- Combobox: digite ou selecione -->
+      <div class="combo">
+        <input id="nome" class="combo__input" list="nomes" placeholder="Digite ou selecione uma opção" />
+        <p id="fill" class="hidden">Preencha este campo*</p>
+        <p id="NaName" class="hidden">Digite um político válido*</p>
+        <datalist id="nomes">
+          <option value="Ana Silva"></option>
+          <option value="Bruno Santos"></option>
+          <option value="Carla Souza"></option>
+          <option value="Diego Alves"></option>
+          <option value="Eduarda Lima"></option>
+        </datalist>
+        <!-- setinha decorativa -->
+        
+      </div>
+
+      <div class="actions">
+        <button class="btn btn--search" type="button">
+          <span class="btn__icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+  <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+</svg></span>
+          BUSCAR
+</button>
+      </div>
+      <div class="data">
+  <p id="nameData" class="hidden">Nome</p>
+  <p id="placeName" class="hidden"></p>
+  <p id="placeAge" class="hidden"></p>
+  <p id="ageData" class="hidden">Idade</p>
+</div>
+
+    </div>
+  </section>
+
+    <div class="container">
+    
+        <div class="deputados"><img src="https://republicanos10.org.br/wp-content/uploads/2023/10/dep-fred-linhares-foto-douglas-gomes-30-10-23-800x561.jpg" alt=""> <p><b style="font-weight: 570;">Fred Linhares</b></p>
+        <p class="cargo">Deputado Federal</p>
+    <p class="partido">REPUBLICANOS - DF</p></div>
+
+ <div class="deputados"><img src="https://s2-g1.glbimg.com/SAepuO4i5FB_C5xj2w4Tv09cyZI=/570x620/top/smart/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/U/V/5crEOxSO2xe1dgzC9ksA/img20180313162958709.jpg" alt=""> <p><b style="font-weight: 570;">Alberto Fraga</b></p>
+        <p class="cargo">Deputado Federal</p>
+    <p class="partido">PL - DF</p>
+    
+</div>
+
+
+     <div class="deputados"><img src="https://www.camara.leg.br/internet/deputado/bandep/pagina_do_deputado/204374.jpg" alt=""> <p><b style="font-weight: 570;">Bia Kicis</b></p>
+        <p class="cargo">Deputado Federal</p>
+    <p class="partido">PL - DF</p></div>
+
+
+     <div class="deputados"><img src="https://www.cl.df.gov.br/documents/10162/26247247/2211221CG+%28180%29.jpg/7c1636d3-770a-a390-2022-c12a30e3b7f5?t=1668785464258" alt=""> <p><b style="font-weight: 570;">Rafael Prudente</b></p>
+        <p class="cargo">Deputado Federal</p>
+    <p class="partido">MDB - DF</p></div>
+
+     <div class="deputados"><img src="https://storage-download.googleapis.com/politicos-bucket-org/77230d65-7028-48ec-8c0e-24705d79265f.jpg" alt=""> <p><b style="font-weight: 570;">Domingos Sávio</b></p>
+        <p class="cargo">Deputado Federal</p>
+    <p class="partido">PL - DF</p></div>
+
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

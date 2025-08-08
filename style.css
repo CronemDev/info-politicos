@@ -1,0 +1,469 @@
+/* Reset básico e fonte global */
+body {
+    background-color: #D9D9D9;
+    margin: 0;
+    padding: 0;
+    font-family: Montserrat, sans-serif;
+}
+
+/* Barra de navegação */
+.nav-bar {
+    width: 100%;
+    background-color: white;
+    height: 7vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-bar img {
+    height: 80%; /* proporcional à navbar */
+    max-height: 50px;
+    width: auto;
+}
+
+/* Título */
+h1 {
+    font-weight: 400;
+    font-size: 2.2rem;
+    text-align: center;
+    position: relative;
+    margin-top: 10vh; /* espaçamento a partir do topo */
+}
+
+/* Campo de entrada */
+#btnInput {
+    display: block;
+    margin: 5vh auto;
+    border: none;
+    border-radius: 500px;
+    width: 60%;
+    max-width: 500px;
+    height: 50px;
+    font-size: 1rem;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+#btnInput:focus {
+    outline: none;
+}
+
+/* Container dos cards */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 80px;
+}
+
+/* Card de deputado */
+.deputados {
+    background-color: white;
+    width: 250px;
+    height: auto;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.deputados img {
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.deputados p {
+    font-size: 1.6rem;
+    margin-top: 10px;
+    font-weight: 400;
+}
+.deputados .cargo{
+    font-size: 1rem;
+    margin-top: -1rem;
+}
+.deputados .partido{
+    font-size: 0.8rem;
+    margin-top: -0.2rem;
+}
+/* Responsividade */
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 1.8rem;
+        margin-top: 8vh;
+    }
+
+    #btnInput {
+        width: 80%;
+        height: 45px;
+        font-size: 0.9rem;
+    }
+
+    .deputados {
+        background-color: transparent; /* Remover fundo branco em telas menores */
+        width: calc(50% - 20px); /* dois por linha, com espaçamento */
+        height: auto;
+        display: flex;
+        flex-direction: row;
+    }
+}
+@media screen and (max-width: 768px) {
+
+
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+        margin-top: 6vh;
+    }
+
+    #btnInput {
+        width: 90%;
+        height: 40px;
+        font-size: 0.85rem;
+    }
+
+    /* Reset básico e fonte global */
+body {
+    background-color: #D9D9D9;
+    margin: 0;
+    padding: 0;
+    font-family: Montserrat, sans-serif;
+}
+
+/* Barra de navegação */
+.nav-bar {
+    width: 100%;
+    background-color: white;
+    height: 7vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-bar img {
+    height: 80%; /* proporcional à navbar */
+    max-height: 50px;
+    width: auto;
+}
+
+/* Título */
+h1 {
+    font-weight: 400;
+    font-size: 2.2rem;
+    text-align: center;
+    position: relative;
+    margin-top: 10vh; /* espaçamento a partir do topo */
+}
+
+/* Campo de entrada */
+#btnInput {
+    display: block;
+    margin: 5vh auto;
+    border: none;
+    border-radius: 500px;
+    width: 60%;
+    max-width: 500px;
+    height: 50px;
+    font-size: 1rem;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+#btnInput:focus {
+    outline: none;
+}
+
+/* Container dos cards */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 80px;
+}
+
+/* Card de deputado */
+.deputados {
+    background-color: white;
+    width: 250px;
+    height: auto;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.deputados img {
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.deputados p {
+    font-size: 1.6rem;
+    margin-top: 10px;
+    font-weight: 400;
+}
+.deputados .cargo{
+    font-size: 1rem;
+    margin-top: -1rem;
+}
+.deputados .partido{
+    font-size: 0.8rem;
+    margin-top: -0.2rem;
+}
+/* Responsividade */
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 1.8rem;
+        margin-top: 8vh;
+    }
+
+    #btnInput {
+        width: 80%;
+        height: 45px;
+        font-size: 0.9rem;
+    }
+    .deputados p{
+        font-size: 25px;
+        display: flex;
+        white-space: nowrap;  /* Impede que o texto quebre para a próxima linha */
+        margin-left: 10px;
+        margin-top: -20px;
+    }
+    .container .deputados img{
+        width: 100px;
+        height: 100px;
+    }
+
+    .container .deputados {
+        background-color: white;
+        width: 130%;
+        height: 10px;
+        display: flex;
+        flex-direction: row;
+    }
+}
+
+/* Responsividade - Celulares pequenos */
+@media (min-width: 480px) {
+    h1 {
+        font-size: 1.2rem;
+        margin-top: 6vh;
+    }
+
+    #btnInput {
+        width: 90%;
+        height: 40px;
+        font-size: 0.85rem;
+    }
+
+    .container .deputados {
+        width: 350px;
+        padding: 10px;
+        flex-direction: row; /* Alinhar horizontalmente */
+        margin-left: -10px; /* Mover para a esquerda */
+    }
+
+    .container .deputados p{
+        font-size: 0.9rem;
+    }
+
+    .container .deputados img {
+        width: 5rem;
+        height: 5rem;
+    }
+}}
+
+
+
+:root{
+  --border:#e5e5e5;
+  --header-bg:#f2f2f2;
+  --text:#333;
+  --muted:#7a7a7a;
+  --radius:6px;
+  --green:#2f6f52;
+  --green-hover:#275d45;
+}
+
+
+.card{
+
+  max-width: 1100px;
+  margin: 0 auto;
+  border:1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background:#fff;
+}
+
+.card__header{
+  background: var(--header-bg);
+  padding:14px 18px;
+  font-weight:600;
+}
+
+.card__body{
+  padding:18px;
+
+}
+
+.label{
+  display:block;
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin-bottom:8px;
+}
+
+/* Combobox */
+.combo{
+  position: relative;
+  width: 100%;
+}
+
+.combo__input{
+  width: 93%;
+  height: 40px;
+  padding: 0 42px 0 12px; /* espaço pra setinha */
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 0.98rem;
+  outline: none;
+}
+
+.combo__input::placeholder{
+  color:#b5b5b5;
+}
+
+.combo__input:focus{
+  border-color:#c9c9c9;
+  box-shadow: 0 0 0 3px rgba(0,0,0,0.04);
+}
+
+/* setinha visual à direita */
+.combo__arrow{
+  position:absolute;
+  right:10px;
+  top:0;
+  height: 100%;
+  display:flex;
+  align-items:center;
+  color:#9a9a9a;
+  pointer-events:none;
+  font-size: 1rem;
+}
+
+/* Área do botão */
+.actions{
+  display:flex;
+  justify-content:center;
+  margin:22px 0 6px;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  border: none;
+  border-radius:4px;
+  padding:10px 18px;
+  font-weight:700;
+  letter-spacing:.5px;
+  cursor:pointer;
+}
+
+.btn--search{
+  background: var(--green);
+  color: #fff;
+}
+
+.btn--search:hover{
+  background: var(--green-hover);
+}
+
+.btn__icon{
+  line-height:0;
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 1.8rem;
+        margin-top: 8vh;
+    }
+
+    #btnInput {
+        width: 80%;
+        height: 45px;
+        font-size: 0.9rem;
+    }
+
+    .container .deputados{
+        display: flex;
+        flex-wrap: wrap;
+    
+    }
+
+
+    .container .deputados {
+        width: 400px;
+        height: 100px;
+
+    
+    }
+
+    .combo__input{
+        width: 290px;
+    }
+    
+}
+
+
+.hidden{
+    display: none;
+}
+
+#fill{
+ font-size: 0.8rem;
+ margin-top: 9px;
+ color: red; 
+}
+
+
+
+.data { display: flex; gap: 450px; }
+.data > p { min-width: 0; } 
+
+
+#nameData {
+    font-size: 1.2rem;
+    font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* idem se quiser no ageData */
+#ageData {
+    font-size: 1.2rem;
+    font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* classe para esconder/mostrar via JS */
+.hidden { display: none; }
